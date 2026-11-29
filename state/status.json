@@ -24,7 +24,7 @@
       "published_at": "2026-11-28T19:00+05:00"
     },
     "2026-11-28_1930_ig": {
-      "status": "published",
+      "status": "error",
       "version": 4,
       "scheduled_at": "2026-11-28T19:30",
       "platform": "instagram",
@@ -32,7 +32,7 @@
       "feedback": [],
       "approved_at": "2026-11-27T21:43+05:00",
       "published_at": "2026-11-28T19:30+05:00",
-      "manual": true
+      "error": "Instagram: Invalid OAuth access token - Cannot parse access token"
     },
     "2026-11-29_0900_tg": {
       "status": "published",
@@ -55,7 +55,7 @@
       "published_at": "2026-11-29T09:45+05:00"
     },
     "2026-11-29_1230_ig": {
-      "status": "published",
+      "status": "error",
       "version": 3,
       "scheduled_at": "2026-11-29T12:30",
       "platform": "instagram",
@@ -75,7 +75,7 @@
       "missed_notice": true,
       "approved_at": "2026-11-29T15:46+05:00",
       "published_at": "2026-11-29T15:47+05:00",
-      "manual": true
+      "error": "Instagram: Invalid OAuth access token - Cannot parse access token"
     },
     "2026-11-29_1900_tg": {
       "status": "approved",
