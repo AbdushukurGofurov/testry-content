@@ -1,5 +1,5 @@
 {
-  "offset": 675093933,
+  "offset": 675093934,
   "admin_chat_id": 6121307128,
   "posts": {
     "2026-11-28_0900_tg": {
@@ -78,7 +78,7 @@
       "manual": true
     },
     "2026-11-29_1900_tg": {
-      "status": "review",
+      "status": "approved",
       "version": 3,
       "scheduled_at": "2026-11-29T19:00",
       "platform": "telegram",
@@ -94,7 +94,8 @@
           "text": "videoda yong'oqvoy o'zi gapirib chiqisn",
           "at": "2026-11-29T15:36+05:00"
         }
-      ]
+      ],
+      "approved_at": "2026-11-29T15:47+05:00"
     }
   },
   "morning_sent": {
