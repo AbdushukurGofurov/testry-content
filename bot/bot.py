@@ -449,6 +449,7 @@ def apply_control(state):
         info = state["posts"].get(pid)
         if info:
             info["status"] = "approved"
+            info.setdefault("approved_at", now().isoformat(timespec="minutes"))
             info.pop("manual", None)
             info.pop("error", None)
             if admin:
