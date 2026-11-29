@@ -264,8 +264,20 @@ def handle_updates(state, wait=0):
             info["status"] = "needs_rework"
             state["awaiting_feedback"] = None
             tg("sendMessage", chat_id=chat_id,
-               text=f"📝 Qabul qildim ({target}). Izohingiz bo'yicha qayta tayyorlab, "
-                    "taxminan 1 soat ichida yangi variantni yuboraman.")
+               text=f"📝 Qabul qildim ({target}).\nIzohingiz: «{text[:200]}»\n"
+                    f"Yangi variant {next_rework_text()} tayyorlanib, shu yerga keladi.")
+
+
+def next_rework_text():
+    """Keyingi qayta tayyorlash vaqti (config.json -> rework_times)."""
+    times = sorted(CONFIG.get("rework_times", ["15:38"]))
+    n = now()
+    for t in times:
+        h, m = map(int, t.split(":"))
+        cand = n.replace(hour=h, minute=m, second=0, microsecond=0)
+        if cand > n:
+            return f"bugun soat {t} da"
+    return f"ertaga soat {times[0]} da"
 
 
 def send_status(state, chat_id):
