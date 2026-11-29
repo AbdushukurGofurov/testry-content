@@ -1,5 +1,5 @@
 {
-  "offset": 675093934,
+  "offset": 675093935,
   "admin_chat_id": 6121307128,
   "posts": {
     "2026-11-28_0900_tg": {
@@ -24,13 +24,15 @@
       "published_at": "2026-11-28T19:00+05:00"
     },
     "2026-11-28_1930_ig": {
-      "status": "review",
+      "status": "published",
       "version": 4,
       "scheduled_at": "2026-11-28T19:30",
       "platform": "instagram",
       "review_message_id": 124,
       "feedback": [],
-      "missed_notice": true
+      "missed_notice": true,
+      "approved_at": "2026-11-29T17:02+05:00",
+      "published_at": "2026-11-29T17:03+05:00"
     },
     "2026-11-29_0900_tg": {
       "status": "published",
