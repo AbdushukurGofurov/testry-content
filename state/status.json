@@ -1,5 +1,5 @@
 {
-  "offset": 675093927,
+  "offset": 675093928,
   "admin_chat_id": 6121307128,
   "posts": {
     "2026-11-28_0900_tg": {
@@ -81,12 +81,14 @@
           "text": "musiq qo'yilsin \n\nrasm o'zgarishi silliq bo'lsin titramasinb chiroyli bo'ksin",
           "at": "2026-11-29T08:18+05:00"
         }
-      ]
+      ],
+      "reject_part": "rasm",
+      "feedback_prompt_id": 95
     }
   },
   "morning_sent": {
     "2026-11-28": true,
     "2026-11-29": true
   },
-  "awaiting_feedback": null
+  "awaiting_feedback": "2026-11-29_1900_tg"
 }
