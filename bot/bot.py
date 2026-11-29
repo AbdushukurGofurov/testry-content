@@ -434,8 +434,27 @@ def check_instagram(state):
         tg("sendMessage", chat_id=admin, text=f"⚠️ Instagram tokeni ishlamayapti: {e}\nTokenni yangilab, IG_ACCESS_TOKEN secret'ini almashtiring.")
 
 
+def apply_control(state):
+    """control/republish.json dagi postlarni qayta chop etishga qo'yadi (bir martalik buyruq)."""
+    f = ROOT / "control" / "republish.json"
+    if not f.exists():
+        return
+    ids = json.loads(f.read_text(encoding="utf-8"))
+    admin = admin_id(state)
+    for pid in ids:
+        info = state["posts"].get(pid)
+        if info:
+            info["status"] = "approved"
+            info.pop("manual", None)
+            info.pop("error", None)
+            if admin:
+                tg("sendMessage", chat_id=admin, text=f"🔁 {pid} qayta chop etishga qo'yildi.")
+    f.unlink()
+    git("add", "-A", "control")
+
+
 def run_once(state, wait=0):
-    for step in (lambda st: handle_updates(st, wait), check_instagram, send_new_for_review, remind_pending, publish_due):
+    for step in (apply_control, lambda st: handle_updates(st, wait), check_instagram, send_new_for_review, remind_pending, publish_due):
         try:
             step(state)
         except Exception as e:  # noqa: BLE001
