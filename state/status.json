@@ -1,5 +1,5 @@
 {
-  "offset": 675093916,
+  "offset": 675093917,
   "admin_chat_id": 6121307128,
   "posts": {
     "2026-11-28_0900_tg": {
@@ -45,7 +45,7 @@
       "approved_at": "2026-11-29T08:15+05:00"
     },
     "2026-11-29_1230_ig": {
-      "status": "review",
+      "status": "rejected",
       "version": 1,
       "scheduled_at": "2026-11-29T12:30",
       "platform": "instagram",
