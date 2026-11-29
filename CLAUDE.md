@@ -49,9 +49,11 @@ Chizgandan keyin rasmlarni ochib ko'ring: matn sig'ganmi, maskot matnni yopmagan
 **Maskot qoidasi:** Yong'oqvoy faqat `brand/yongoqvoy_asset_sheet.png` dagi rasmlardan.
 Hech qachon qayta chizilmaydi, rangi o'zgartirilmaydi.
 
-**Video (Reels / Telegram video):** 1080×1920, 15–30 s. Hozircha: 3–5 ta `size: "ig"` slayd
-chizib, ffmpeg bilan har biriga 4–6 s, yumshoq zoom va o'tish bilan mp4 qiling
-(`-c:v libx264 -preset veryfast -crf 20 -pix_fmt yuv420p`). Ovoz kerak emas.
+**Video (Reels / Telegram video):** faqat `tools/make_video.py` bilan:
+`python tools/make_video.py spec.json queue/<papka>` → `video.mp4` (1080×1920, musiqa bilan,
+silliq zoom va fade o'tishlar, titramaydi). spec: `{"seconds_per_slide": 4.5, "music_seed": N,
+"slides": [...render.py slaydlari...]}`, 3–5 slayd. Har bir videoga boshqa `music_seed` bering
+(kuy takrorlanmasin). O'zingiz ffmpeg buyrug'i yozmang. Natijadan 2–3 kadr chiqarib ko'ring.
 
 ## Birinchi postlar: progrev (28–30-noyabr)
 Mahsulotni darhol taklif qilmaymiz. Avval og'riq, keyin sabab, keyin yechim:

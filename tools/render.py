@@ -20,7 +20,7 @@ import sys
 from playwright.sync_api import sync_playwright
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-SIZES = {"ig": (1080, 1350), "tg": (1080, 1080)}
+SIZES = {"ig": (1080, 1350), "tg": (1080, 1080), "reel": (1080, 1920)}
 
 
 def rich(text):
@@ -44,7 +44,7 @@ body{width:%(w)dpx;height:%(h)dpx;font-family:M;color:#fff;overflow:hidden;
 .title{font-weight:800;font-size:%(tsize)dpx;line-height:1.08;max-width:%(tw)dpx}
 .body{font-weight:500;font-size:40px;line-height:1.35;margin-top:38px;color:#DCEBFA;max-width:%(bw)dpx}
 .c{color:#38D1E9}.o{color:#ED7227}
-.pose{position:absolute;right:70px;bottom:62px;height:%(ph)dpx;filter:drop-shadow(0 18px 30px rgba(0,0,0,.45))}
+.pose{position:absolute;right:70px;bottom:%(pb)dpx;height:%(ph)dpx;filter:drop-shadow(0 18px 30px rgba(0,0,0,.45))}
 .foot{position:absolute;left:124px;bottom:104px;font-weight:800;font-size:38px;color:#38D1E9}
 .foot small{font-weight:700;font-size:22px;color:#9FB8D6;letter-spacing:3px;display:block;margin-top:6px}
 .cta{display:inline-block;margin-top:44px;padding:22px 38px;border-radius:999px;font-weight:800;font-size:34px;
@@ -56,8 +56,10 @@ body{width:%(w)dpx;height:%(h)dpx;font-family:M;color:#fff;overflow:hidden;
 def slide_html(s, w, h, idx, total):
     long_title = len(s.get("title", "")) > 38
     css = CSS % {"f": (ROOT / "brand" / "fonts").as_uri(), "w": w, "h": h,
-                 "tsize": 72 if long_title else 88, "tw": w - 330 if s.get("pose") else w - 250,
-                 "bw": w - 420 if s.get("pose") else w - 250, "ph": int(h * 0.40)}
+                 "tsize": (84 if long_title else 100) if h > 1500 else (72 if long_title else 88), "tw": w - 330 if s.get("pose") else w - 250,
+                 "bw": w - 420 if s.get("pose") else w - 250,
+                 "ph": int(h * 0.31) if h > 1500 else int(h * 0.40),
+                 "pb": 190 if h > 1500 else 62}
     pose = s.get("pose")
     pose_img = f'<img class="pose" src="{(ROOT / "brand" / "sprites" / (pose + ".png")).as_uri()}">' if pose else ""
     page = f'<div class="page">{idx}/{total}</div>' if total > 1 else ""
