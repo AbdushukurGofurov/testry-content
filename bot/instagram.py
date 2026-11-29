@@ -19,7 +19,16 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 
 
 def _token():
-    return os.environ["IG_ACCESS_TOKEN"].strip()
+    # Nusxalashda tushib qolgan bo'sh joy, qo'shtirnoq yoki "Bearer " ni olib tashlaymiz
+    t = os.environ["IG_ACCESS_TOKEN"].strip().strip('"').strip("'")
+    if t.lower().startswith("bearer "):
+        t = t[7:].strip()
+    return t.split()[0] if t else t
+
+
+def _api():
+    """Facebook turidagi token (EAA...) graph.facebook.com da, Instagram tokeni (IG...) graph.instagram.com da ishlaydi."""
+    return "https://graph.facebook.com/v25.0" if _token().startswith("EAA") else API
 
 
 def _uid():
@@ -32,11 +41,13 @@ def _uid():
 
 def _call(method, path, **params):
     params["access_token"] = _token()
-    r = requests.request(method, f"{API}/{path}", data=params if method == "POST" else None,
+    r = requests.request(method, f"{_api()}/{path}", data=params if method == "POST" else None,
                          params=params if method == "GET" else None, timeout=120)
     data = r.json()
     if "error" in data:
-        raise RuntimeError(f"Instagram: {data['error'].get('message')}")
+        t = _token()
+        hint = f" [token: {t[:4]}…, uzunligi {len(t)}, manzil {_api().split('/')[2]}]"
+        raise RuntimeError(f"Instagram: {data['error'].get('message')}{hint}")
     return data
 
 
