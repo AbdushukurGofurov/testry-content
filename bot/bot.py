@@ -315,6 +315,9 @@ def send_new_for_review(state):
         if info.get("status") in ("review", "approved", "published") and info.get("version") == version:
             continue
         if info.get("status") in ("rejected", "needs_rework") and info.get("version") == version:
+            continue
+        if info.get("status") == "error" and info.get("approved_at") and info.get("version") == version:
+            continue  # tasdiqlangan, lekin chiqarishda xato — qayta tasdiqqa yubormaymiz
             continue  # yangi versiya kelishini kutamiz
         when = post.get("scheduled_at", "")
         head = (f"🆕 Tasdiqlash uchun: {post_id}\n"
@@ -388,6 +391,7 @@ def publish_due(state):
         except Exception as e:  # noqa: BLE001
             info["status"] = "error"
             info["error"] = str(e)
+            info["last_error"] = str(e)
             if admin:
                 tg("sendMessage", chat_id=admin, text=f"⚠️ {post_id} ni chiqarishda xato: {e}")
 
