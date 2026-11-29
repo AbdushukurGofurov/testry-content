@@ -9,6 +9,7 @@ spec.json:
      "kicker": "Testry", "cta": "Havola bio'da"}
   ]
 }
+"say": "..." — Yong'oqvoyning gapi, maskot ustida nutq pufakchasida (video uchun).
 *so'z* — moviy urg'u, _so'z_ — to'q sariq urg'u.
 """
 import html
@@ -49,6 +50,12 @@ body{width:%(w)dpx;height:%(h)dpx;font-family:M;color:#fff;overflow:hidden;
 .foot small{font-weight:700;font-size:22px;color:#9FB8D6;letter-spacing:3px;display:block;margin-top:6px}
 .cta{display:inline-block;margin-top:44px;padding:22px 38px;border-radius:999px;font-weight:800;font-size:34px;
  background:linear-gradient(90deg,#ED7227,#7A29B1);align-self:flex-start}
+.say{position:absolute;right:90px;bottom:%(sb)dpx;max-width:%(sw)dpx;padding:34px 40px;border-radius:44px;
+ background:#FFFFFF;color:#011434;font-weight:700;font-size:%(ss)dpx;line-height:1.3;box-shadow:0 16px 40px rgba(0,0,0,.4)}
+.say:after{content:"";position:absolute;right:150px;bottom:-34px;border-width:36px 26px 0 26px;border-style:solid;
+ border-color:#FFFFFF transparent transparent transparent}
+.say .c{color:#388CC0}.say .o{color:#ED7227}
+.say .who{display:block;font-weight:800;font-size:24px;letter-spacing:3px;text-transform:uppercase;color:#ED7227;margin-bottom:10px}
 .page{position:absolute;right:124px;top:118px;font-weight:700;font-size:26px;color:#9FB8D6}
 """
 
@@ -59,17 +66,21 @@ def slide_html(s, w, h, idx, total):
                  "tsize": (84 if long_title else 100) if h > 1500 else (72 if long_title else 88), "tw": w - 330 if s.get("pose") else w - 250,
                  "bw": w - 420 if s.get("pose") else w - 250,
                  "ph": int(h * 0.31) if h > 1500 else int(h * 0.40),
-                 "pb": 190 if h > 1500 else 62}
+                 "pb": 190 if h > 1500 else 62,
+                 "sb": (190 + int(h * 0.31) + 40) if h > 1500 else (62 + int(h * 0.40) + 30),
+                 "sw": w - 260, "ss": 44 if h > 1500 else 36}
     pose = s.get("pose")
     pose_img = f'<img class="pose" src="{(ROOT / "brand" / "sprites" / (pose + ".png")).as_uri()}">' if pose else ""
     page = f'<div class="page">{idx}/{total}</div>' if total > 1 else ""
     cta = f'<div class="cta">{rich(s["cta"])}</div>' if s.get("cta") else ""
     body = f'<div class="body">{rich(s["body"])}</div>' if s.get("body") else ""
+    say = (f'<div class="say"><span class="who">Yong\'oqvoy</span>{rich(s["say"])}</div>'
+           if s.get("say") else "")
     return f"""<html><head><meta charset="utf-8"><style>{css}</style></head><body>
 <div class="frame"></div>{page}
 <div class="wrap"><div class="kicker">{rich(s.get('kicker', 'Testry'))}</div>
 <div class="title">{rich(s.get('title', ''))}</div>{body}{cta}</div>
-{pose_img}<div class="foot">Testry.uz<small>TEST. TRY. SUCCEED.</small></div></body></html>"""
+{pose_img}{say}<div class="foot">Testry.uz<small>TEST. TRY. SUCCEED.</small></div></body></html>"""
 
 
 def render(spec, out_dir):

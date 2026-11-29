@@ -1,0 +1,16 @@
+{
+  "platform": "telegram",
+  "scheduled_at": "2026-11-30T19:00",
+  "type": "poll",
+  "format": "So'rovnoma",
+  "poll": {
+    "question": "Testni topshirdingizmi?",
+    "options": [
+      "Ha, natija qiziqishlarimga yaqin chiqdi",
+      "Ha, natija kutilmagan bo'ldi",
+      "Hali yo'q, bugun topshiraman",
+      "Test haqida birinchi eshityapman"
+    ]
+  },
+  "version": 1
+}
