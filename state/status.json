@@ -1,5 +1,5 @@
 {
-  "offset": 675093921,
+  "offset": 675093922,
   "admin_chat_id": 6121307128,
   "posts": {
     "2026-11-28_0900_tg": {
@@ -35,12 +35,18 @@
       "manual": true
     },
     "2026-11-29_0900_tg": {
-      "status": "rejected",
+      "status": "needs_rework",
       "version": 1,
       "scheduled_at": "2026-11-29T09:00",
       "platform": "telegram",
       "review_message_id": 67,
-      "feedback": [],
+      "feedback": [
+        {
+          "part": "matn",
+          "text": "matn ohiriga kanal linki qo'yilsin share qilinganda odam qo'shilishi uchun,",
+          "at": "2026-11-29T08:18+05:00"
+        }
+      ],
       "reminded": true,
       "approved_at": "2026-11-29T08:15+05:00",
       "reject_part": "matn",
@@ -75,5 +81,5 @@
     "2026-11-28": true,
     "2026-11-29": true
   },
-  "awaiting_feedback": "2026-11-29_0900_tg"
+  "awaiting_feedback": null
 }
