@@ -68,7 +68,8 @@
         }
       ],
       "reject_part": "rasm",
-      "feedback_prompt_id": 73
+      "feedback_prompt_id": 73,
+      "reminded": true
     },
     "2026-11-29_1900_tg": {
       "status": "needs_rework",
