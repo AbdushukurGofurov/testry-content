@@ -102,5 +102,7 @@
     "2026-11-28": true,
     "2026-11-29": true
   },
-  "awaiting_feedback": null
+  "awaiting_feedback": null,
+  "ig_checked": "2026-11-29",
+  "ig_ok": false
 }
