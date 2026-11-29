@@ -1,5 +1,5 @@
 {
-  "offset": 675093918,
+  "offset": 675093919,
   "admin_chat_id": 6121307128,
   "posts": {
     "2026-11-28_0900_tg": {
@@ -45,12 +45,18 @@
       "approved_at": "2026-11-29T08:15+05:00"
     },
     "2026-11-29_1230_ig": {
-      "status": "rejected",
+      "status": "needs_rework",
       "version": 1,
       "scheduled_at": "2026-11-29T12:30",
       "platform": "instagram",
       "review_message_id": 68,
-      "feedback": [],
+      "feedback": [
+        {
+          "part": "rasm",
+          "text": "musiq qo'yilsin \n\nrasm o'zgarishi silliq bo'lsin titramasinb chiroyli bo'ksin",
+          "at": "2026-11-29T08:16+05:00"
+        }
+      ],
       "reject_part": "rasm",
       "feedback_prompt_id": 73
     },
@@ -67,5 +73,5 @@
     "2026-11-28": true,
     "2026-11-29": true
   },
-  "awaiting_feedback": "2026-11-29_1230_ig"
+  "awaiting_feedback": null
 }
