@@ -33,9 +33,34 @@
       "approved_at": "2026-11-27T21:43+05:00",
       "published_at": "2026-11-28T19:30+05:00",
       "manual": true
+    },
+    "2026-11-29_0900_tg": {
+      "status": "review",
+      "version": 1,
+      "scheduled_at": "2026-11-29T09:00",
+      "platform": "telegram",
+      "review_message_id": 67,
+      "feedback": []
+    },
+    "2026-11-29_1230_ig": {
+      "status": "review",
+      "version": 1,
+      "scheduled_at": "2026-11-29T12:30",
+      "platform": "instagram",
+      "review_message_id": 68,
+      "feedback": []
+    },
+    "2026-11-29_1900_tg": {
+      "status": "review",
+      "version": 1,
+      "scheduled_at": "2026-11-29T19:00",
+      "platform": "telegram",
+      "review_message_id": 69,
+      "feedback": []
     }
   },
   "morning_sent": {
-    "2026-11-28": true
+    "2026-11-28": true,
+    "2026-11-29": true
   }
 }
