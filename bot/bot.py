@@ -371,7 +371,7 @@ def publish_due(state):
                     # Instagram ulanmagan: tayyor postni adminga yuboramiz, o'zi joylaydi
                     if admin:
                         send_post(admin, {**post, "text": ""}, folder,
-                                  caption_extra="📲 Instagram uchun tayyor: rasmlarni saqlab, karusel qilib joylang. Matn keyingi xabarda.")
+                                  caption_extra="📲 Instagram ulanmagan (IG_ACCESS_TOKEN yo'q), shuning uchun qo'lda joylang: fayllarni saqlang, matn keyingi xabarda.")
                         tg("sendMessage", chat_id=admin, text=post.get("text", ""))
                     info["status"] = "published"
                     info["published_at"] = now().isoformat(timespec="minutes")
@@ -406,8 +406,36 @@ def sync_state(state):
     git("push", "-q")
 
 
+def check_instagram(state):
+    """Kuniga bir marta Instagram ulanishini tekshiradi va natijani adminga aytadi."""
+    admin = admin_id(state)
+    today = now().date().isoformat()
+    if not admin or state.get("ig_checked") == today:
+        return
+    state["ig_checked"] = today
+    if not os.environ.get("IG_ACCESS_TOKEN", "").strip():
+        print("Instagram: IG_ACCESS_TOKEN yo'q")
+        state["ig_ok"] = False
+        tg("sendMessage", chat_id=admin, text=(
+            "⚠️ Instagram avtomatik yuklash o'chiq: GitHub Secrets'da IG_ACCESS_TOKEN topilmadi.\n"
+            "Ombor → Settings → Secrets and variables → Actions → Repository secrets bo'limiga "
+            "aynan shu nom bilan qo'shing. Ungacha Instagram postlari sizga qo'lda joylash uchun yuboriladi."))
+        return
+    try:
+        import instagram  # noqa: PLC0415
+        me = instagram._call("GET", "me", fields="user_id,username")
+        print(f"Instagram: ulangan @{me.get('username')}")
+        if not state.get("ig_ok"):
+            tg("sendMessage", chat_id=admin, text=f"✅ Instagram ulandi: @{me.get('username')}. Postlar endi avtomatik chiqadi.")
+        state["ig_ok"] = True
+    except Exception as e:  # noqa: BLE001
+        print(f"Instagram: {e}")
+        state["ig_ok"] = False
+        tg("sendMessage", chat_id=admin, text=f"⚠️ Instagram tokeni ishlamayapti: {e}\nTokenni yangilab, IG_ACCESS_TOKEN secret'ini almashtiring.")
+
+
 def run_once(state, wait=0):
-    for step in (lambda st: handle_updates(st, wait), send_new_for_review, remind_pending, publish_due):
+    for step in (lambda st: handle_updates(st, wait), check_instagram, send_new_for_review, remind_pending, publish_due):
         try:
             step(state)
         except Exception as e:  # noqa: BLE001
