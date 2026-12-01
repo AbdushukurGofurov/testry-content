@@ -1,5 +1,5 @@
 {
-  "offset": 675093939,
+  "offset": 675093940,
   "admin_chat_id": 6121307128,
   "posts": {
     "2026-11-28_0900_tg": {
@@ -128,12 +128,13 @@
       "published_at": "2026-11-30T21:01+05:00"
     },
     "2026-12-01_0900_tg": {
-      "status": "review",
+      "status": "approved",
       "version": 1,
       "scheduled_at": "2026-12-01T09:00",
       "platform": "telegram",
       "review_message_id": 159,
-      "feedback": []
+      "feedback": [],
+      "approved_at": "2026-12-01T07:42+05:00"
     },
     "2026-12-01_1730_ig": {
       "status": "review",
