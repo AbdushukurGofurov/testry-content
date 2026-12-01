@@ -427,7 +427,7 @@ def check_instagram(state):
         return
     try:
         import instagram  # noqa: PLC0415
-        me = instagram._call("GET", "me", fields="user_id,username")
+        me = instagram._call("GET", instagram._uid(), fields="username")  # har ikkala token turida ishlaydi
         print(f"Instagram: ulangan @{me.get('username')}")
         if not state.get("ig_ok"):
             tg("sendMessage", chat_id=admin, text=f"✅ Instagram ulandi: @{me.get('username')}. Postlar endi avtomatik chiqadi.")

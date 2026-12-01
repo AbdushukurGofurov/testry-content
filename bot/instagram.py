@@ -124,4 +124,4 @@ def refresh_token():
 
 
 if __name__ == "__main__":
-    print(json.dumps(_call("GET", "me", fields="user_id,username"), ensure_ascii=False))
+    print(json.dumps(_call("GET", _uid(), fields="username"), ensure_ascii=False))
