@@ -1,0 +1,16 @@
+{
+  "platform": "telegram",
+  "scheduled_at": "2026-12-02T19:00",
+  "type": "poll",
+  "format": "So'rovnoma",
+  "poll": {
+    "question": "Siz allaqachon testni topshirdingizmi?",
+    "options": [
+      "Ha, natijam qiziqishlarimga yaqin chiqdi",
+      "Ha, lekin natija men uchun kutilmagan bo'ldi",
+      "Hali yo'q — @testryuz_bot da topshirib ko'raman",
+      "Testry haqida endi bilyapman"
+    ]
+  },
+  "version": 1
+}
