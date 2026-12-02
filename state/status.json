@@ -158,11 +158,11 @@
       "published_at": "2026-12-01T19:00+05:00"
     },
     "2026-12-02_0900_tg": {
-      "status": "needs_rework",
-      "version": 1,
+      "status": "review",
+      "version": 2,
       "scheduled_at": "2026-12-02T09:00",
       "platform": "telegram",
-      "review_message_id": 170,
+      "review_message_id": 194,
       "feedback": [
         {
           "part": "matn",
@@ -170,9 +170,6 @@
           "at": "2026-12-02T08:37+05:00"
         }
       ],
-      "reminded": true,
-      "reject_part": "matn",
-      "feedback_prompt_id": 182,
       "missed_notice": true
     },
     "2026-12-02_1900_tg": {
@@ -185,11 +182,11 @@
       "approved_at": "2026-12-02T08:38+05:00"
     },
     "2026-12-02_1930_ig": {
-      "status": "needs_rework",
-      "version": 1,
+      "status": "review",
+      "version": 2,
       "scheduled_at": "2026-12-02T19:30",
       "platform": "instagram",
-      "review_message_id": 179,
+      "review_message_id": 202,
       "feedback": [
         {
           "part": "matn",
@@ -201,9 +198,7 @@
           "text": "Cto chopildi uni vazifasi Abdushukur ga yuklandinshuni to'g'irla",
           "at": "2026-12-02T08:38+05:00"
         }
-      ],
-      "reject_part": "rasm",
-      "feedback_prompt_id": 190
+      ]
     }
   },
   "morning_sent": {
