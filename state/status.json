@@ -1,5 +1,5 @@
 {
-  "offset": 675093950,
+  "offset": 675093951,
   "admin_chat_id": 6121307128,
   "posts": {
     "2026-11-28_0900_tg": {
@@ -194,6 +194,11 @@
           "part": "matn",
           "text": "Cto chopildi uni vazifasi Abdushukur ga yuklandinshuni to'g'irla",
           "at": "2026-12-02T08:38+05:00"
+        },
+        {
+          "part": "rasm",
+          "text": "Cto chopildi uni vazifasi Abdushukur ga yuklandinshuni to'g'irla",
+          "at": "2026-12-02T08:38+05:00"
         }
       ],
       "reject_part": "rasm",
@@ -207,7 +212,7 @@
     "2026-12-01": true,
     "2026-12-02": true
   },
-  "awaiting_feedback": "2026-12-02_1930_ig",
+  "awaiting_feedback": null,
   "ig_checked": "2026-12-02",
   "ig_ok": true
 }
