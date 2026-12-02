@@ -1,5 +1,5 @@
 {
-  "offset": 675093951,
+  "offset": 675093952,
   "admin_chat_id": 6121307128,
   "posts": {
     "2026-11-28_0900_tg": {
@@ -158,7 +158,7 @@
       "published_at": "2026-12-01T19:00+05:00"
     },
     "2026-12-02_0900_tg": {
-      "status": "review",
+      "status": "published",
       "version": 2,
       "scheduled_at": "2026-12-02T09:00",
       "platform": "telegram",
@@ -170,7 +170,9 @@
           "at": "2026-12-02T08:37+05:00"
         }
       ],
-      "missed_notice": true
+      "missed_notice": true,
+      "approved_at": "2026-12-02T15:43+05:00",
+      "published_at": "2026-12-02T15:43+05:00"
     },
     "2026-12-02_1900_tg": {
       "status": "approved",
