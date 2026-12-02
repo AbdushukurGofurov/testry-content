@@ -172,7 +172,8 @@
       ],
       "reminded": true,
       "reject_part": "matn",
-      "feedback_prompt_id": 182
+      "feedback_prompt_id": 182,
+      "missed_notice": true
     },
     "2026-12-02_1900_tg": {
       "status": "approved",
