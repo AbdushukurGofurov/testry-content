@@ -1,5 +1,5 @@
 {
-  "offset": 675093944,
+  "offset": 675093945,
   "admin_chat_id": 6121307128,
   "posts": {
     "2026-11-28_0900_tg": {
@@ -158,12 +158,18 @@
       "published_at": "2026-12-01T19:00+05:00"
     },
     "2026-12-02_0900_tg": {
-      "status": "rejected",
+      "status": "needs_rework",
       "version": 1,
       "scheduled_at": "2026-12-02T09:00",
       "platform": "telegram",
       "review_message_id": 170,
-      "feedback": [],
+      "feedback": [
+        {
+          "part": "matn",
+          "text": "Cto chopildi uni vazifasi Abdushukur ga yuklandinshuni to'g'irla",
+          "at": "2026-12-02T08:37+05:00"
+        }
+      ],
       "reminded": true,
       "reject_part": "matn",
       "feedback_prompt_id": 182
@@ -192,7 +198,7 @@
     "2026-12-01": true,
     "2026-12-02": true
   },
-  "awaiting_feedback": "2026-12-02_0900_tg",
+  "awaiting_feedback": null,
   "ig_checked": "2026-12-02",
   "ig_ok": true
 }
