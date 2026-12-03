@@ -216,13 +216,14 @@
       "published_at": "2026-12-03T09:00+05:00"
     },
     "2026-12-03_1230_ig": {
-      "status": "approved",
+      "status": "published",
       "version": 1,
       "scheduled_at": "2026-12-03T12:30",
       "platform": "instagram",
       "review_message_id": 213,
       "feedback": [],
-      "approved_at": "2026-12-03T07:58+05:00"
+      "approved_at": "2026-12-03T07:58+05:00",
+      "published_at": "2026-12-03T12:31+05:00"
     },
     "2026-12-03_1900_tg": {
       "status": "approved",
