@@ -1,0 +1,17 @@
+{
+  "platform": "telegram",
+  "scheduled_at": "2026-12-05T19:00",
+  "type": "poll",
+  "format": "So'rovnoma",
+  "poll": {
+    "question": "5 yo'nalishdan qaysi biri sizniki? IT'ning qaysi yo'nalishi sizga qiziq?",
+    "options": [
+      "Dasturlash — ilova va saytlar yaratish",
+      "UX/UI dizayn — qulay va chiroyli interfeys",
+      "Ma'lumotlar tahlili — raqamlardan xulosa",
+      "Kiberxavfsizlik — tizimlarni himoya qilish",
+      "Loyiha boshqaruvi — jamoa ishini tashkil qilish"
+    ]
+  },
+  "version": 1
+}

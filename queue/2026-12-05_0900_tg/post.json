@@ -1,0 +1,11 @@
+{
+  "platform": "telegram",
+  "scheduled_at": "2026-12-05T09:00",
+  "type": "photo",
+  "format": "Post+rasm",
+  "text": "<b>IT degani faqat kod yozish emas.</b> 💻\n\nKo'pchilik IT ni faqat dasturchilar sohasi deb o'ylaydi. Aslida bu yerda turli qiziqishdagi odamlar uchun joy bor: kimdir chizishni, kimdir tahlil qilishni, kimdir odamlar bilan ishlashni yaxshi ko'radi.\n\nIT dagi 5 ta yo'nalish:\n— <b>Dasturlash</b> — ilova va saytlarning ishlashini yaratadi.\n— <b>UX/UI dizayn</b> — ilovani qulay va chiroyli qiladi.\n— <b>Ma'lumotlar tahlili</b> — raqamlardan xulosa chiqaradi.\n— <b>Kiberxavfsizlik</b> — tizim va ma'lumotlarni himoya qiladi.\n— <b>Loyiha boshqaruvi</b> — jamoa ishini rejalashtiradi va muvofiqlashtiradi.\n\nQaysi biri sizga yaqinroq? @testryuz_bot dagi qiziqishlar testi qaysi yo'nalishlarni o'rganishga arziydi — shuni ko'rsatadi. Qarorni esa siz qabul qilasiz.\n\n<i>Testry — o'zingizni biling, ongli tanlang.</i>\n📢 Kanalimiz: @testry_uz",
+  "media": [
+    "1.png"
+  ],
+  "version": 1
+}
