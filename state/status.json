@@ -246,13 +246,14 @@
       "published_at": "2026-12-04T09:00+05:00"
     },
     "2026-12-04_1900_tg": {
-      "status": "approved",
+      "status": "published",
       "version": 1,
       "scheduled_at": "2026-12-04T19:00",
       "platform": "telegram",
       "review_message_id": 224,
       "feedback": [],
-      "approved_at": "2026-12-04T07:44+05:00"
+      "approved_at": "2026-12-04T07:44+05:00",
+      "published_at": "2026-12-04T19:00+05:00"
     },
     "2026-12-04_2100_ig": {
       "status": "approved",
