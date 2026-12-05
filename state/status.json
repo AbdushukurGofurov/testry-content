@@ -271,7 +271,8 @@
       "scheduled_at": "2026-12-05T09:00",
       "platform": "telegram",
       "review_message_id": 240,
-      "feedback": []
+      "feedback": [],
+      "reminded": true
     },
     "2026-12-05_1730_ig": {
       "status": "review",
