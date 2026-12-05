@@ -264,6 +264,30 @@
       "feedback": [],
       "approved_at": "2026-12-04T07:45+05:00",
       "published_at": "2026-12-04T21:02+05:00"
+    },
+    "2026-12-05_0900_tg": {
+      "status": "review",
+      "version": 1,
+      "scheduled_at": "2026-12-05T09:00",
+      "platform": "telegram",
+      "review_message_id": 240,
+      "feedback": []
+    },
+    "2026-12-05_1730_ig": {
+      "status": "review",
+      "version": 1,
+      "scheduled_at": "2026-12-05T17:30",
+      "platform": "instagram",
+      "review_message_id": 241,
+      "feedback": []
+    },
+    "2026-12-05_1900_tg": {
+      "status": "review",
+      "version": 1,
+      "scheduled_at": "2026-12-05T19:00",
+      "platform": "telegram",
+      "review_message_id": 243,
+      "feedback": []
     }
   },
   "morning_sent": {
@@ -273,7 +297,8 @@
     "2026-12-01": true,
     "2026-12-02": true,
     "2026-12-03": true,
-    "2026-12-04": true
+    "2026-12-04": true,
+    "2026-12-05": true
   },
   "awaiting_feedback": null,
   "ig_checked": "2026-12-05",
