@@ -1,0 +1,18 @@
+{
+  "platform": "telegram",
+  "scheduled_at": "2026-12-06T19:00",
+  "type": "poll",
+  "format": "So'rovnoma",
+  "poll": {
+    "question": "6 turdan qaysi biri sizga ko'proq o'xshaydi?",
+    "options": [
+      "Realistik — qo'l bilan ishlash, texnika",
+      "Tadqiqotchi — o'rganish, tahlil, savol berish",
+      "San'atkor — ijod, dizayn, g'oyalar",
+      "Ijtimoiy — odamlarga yordam, o'rgatish",
+      "Tadbirkor — boshqarish, ishontirish, loyiha",
+      "Tartibli — aniqlik, hujjatlar, raqamlar"
+    ]
+  },
+  "version": 1
+}
