@@ -4,9 +4,9 @@ name: Testry kontent boti
 # so'ng keyingi ishga tushirishni o'zi chaqiradi (uzluksiz zanjir).
 # Jadval (cron) — zanjir uzilib qolsa, qayta ulash uchun zaxira.
 
+# TO'XTATILGAN (2026-12-06, Abdushukur iltimosi bilan). Qayta yoqish uchun pastdagi
+# schedule va "Keyingi ishga tushirish" qadamini qaytarish kerak.
 on:
-  schedule:
-    - cron: "*/15 * * * *"
   workflow_dispatch: {}
 
 permissions:
@@ -39,8 +39,3 @@ jobs:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           LOOP_MINUTES: "25"
         run: python bot/bot.py
-      - name: Keyingi ishga tushirish
-        if: always()
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: gh workflow run bot.yml --ref main || true
