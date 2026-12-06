@@ -1,5 +1,5 @@
 {
-  "offset": 675093968,
+  "offset": 675093969,
   "admin_chat_id": 6121307128,
   "posts": {
     "2026-11-28_0900_tg": {
@@ -322,12 +322,18 @@
       "approved_at": "2026-12-06T07:37+05:00"
     },
     "2026-12-06_1930_ig": {
-      "status": "rejected",
+      "status": "needs_rework",
       "version": 1,
       "scheduled_at": "2026-12-06T19:30",
       "platform": "instagram",
       "review_message_id": 261,
-      "feedback": [],
+      "feedback": [
+        {
+          "part": "matn",
+          "text": "Oliygohlar tavsiyasini olmaydi, shuni matndan olib tashlash kerak",
+          "at": "2026-12-06T07:38+05:00"
+        }
+      ],
       "reject_part": "matn",
       "feedback_prompt_id": 268
     }
@@ -343,7 +349,7 @@
     "2026-12-05": true,
     "2026-12-06": true
   },
-  "awaiting_feedback": "2026-12-06_1930_ig",
+  "awaiting_feedback": null,
   "ig_checked": "2026-12-06",
   "ig_ok": true
 }
